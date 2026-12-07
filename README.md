@@ -1,18 +1,20 @@
-# Hira Tanveer — portfolio
+# hiraa001.github.io
 
-A plain HTML/CSS/JS site. No build step.
+My portfolio website — **https://hiraa001.github.io**
 
-## Put it online for free (GitHub Pages)
+![Portfolio preview](images/og-cover.png)
 
-1. On GitHub, create a new **public** repository named exactly `hiraa001.github.io`.
-2. Upload everything in this folder to it: `index.html`, `style.css`, `script.js`, `favicon.svg`, `Hira_Tanveer_Resume.pdf` and the whole `images` folder.
-3. Open the repository's **Settings › Pages**. Under "Build and deployment", choose **Deploy from a branch**, then branch `main`, folder `/ (root)`, and click **Save**.
-4. After a minute or two the site is live at **https://hiraa001.github.io**.
-5. Add that link to your CV header, your LinkedIn "Contact info" and Featured section, and your GitHub profile.
+## What's on it
 
-## Edit it later
+- **Featured projects:** QAssure Hub (a UK new-home warranty platform), Q Mobile (an offline-first Flutter surveyor app), Repaiir (a property repair and insurance-claims platform), Premier Private GP and Marine Tracker.
+- **Apps on Google Play:** Magic AI Object Remover, Backify, Quran for Life and AR Footwear Try-On.
+- **AI:** custom AI agents built with Claude Code, plus two open-source deep-learning image APIs with interactive before/after sliders.
+- **Skills, experience and contact,** with a downloadable CV.
 
-- **Text:** everything is in `index.html`. Each section has a comment above it (`<!-- ============ WORK ============ -->`).
-- **More projects:** see the comment inside the Projects section. Copy a card, write one line on what it does and what you built it with, add a link.
-- **New CV:** replace `Hira_Tanveer_Resume.pdf` with a file of the same name.
-- **Colours:** at the top of `style.css`, in `:root`.
+## Built with
+
+Plain HTML, CSS and JavaScript — no framework or build step. Responsive down to phone width, respects reduced-motion settings, and is hosted on GitHub Pages.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/hira-tanveer-09ab62270/) · [Email](mailto:hiratanveer1430@gmail.com)
