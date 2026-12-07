@@ -312,3 +312,19 @@ h1 {
   .f-node span { display: none; }
   .mail { flex-direction: column; border-radius: 24px; padding: 16px; }
 }
+
+/* Repaiir job lifecycle visual */
+.media-flow { aspect-ratio: 5 / 4; display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: 40px;
+  background: radial-gradient(90% 70% at 100% 0%, rgba(56, 189, 248, .2), transparent 65%), radial-gradient(80% 60% at 0% 100%, rgba(163, 230, 53, .1), transparent 65%), var(--card); }
+.flow-logo { align-self: flex-start; background: #fff; border-radius: 12px; padding: 8px 14px; }
+.flow-logo img { width: 110px; height: auto; }
+.flow-title { margin: 0; font-size: 1.3rem; font-weight: 700; letter-spacing: -.02em; }
+.lifecycle { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; counter-reset: step; }
+.lifecycle li { counter-increment: step; position: relative; padding: 12px 10px 10px; border-radius: 12px; border: 1px solid var(--line-2); background: #0c0c0f; font-size: .88rem; font-weight: 600; }
+.lifecycle li::before { content: counter(step, decimal-leading-zero); display: block; font-family: var(--mono); font-size: .66rem; color: var(--dim); font-weight: 400; margin-bottom: 2px; }
+.lifecycle li i { position: absolute; top: 12px; right: 10px; width: 8px; height: 8px; border-radius: 50%; background: var(--sky); }
+.lifecycle li.done { border-color: rgba(163, 230, 53, .5); }
+.lifecycle li.done i { background: var(--lime); box-shadow: 0 0 10px var(--lime); }
+.flow-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.flow-tags span { font-family: var(--mono); font-size: .72rem; color: var(--muted); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); }
+@media (max-width: 520px) { .media-flow { aspect-ratio: auto; padding: 24px 18px; } .lifecycle { grid-template-columns: repeat(2, 1fr); } }

@@ -72,7 +72,7 @@
   <header class="sec-head">
     <p class="sec-num">01 / Featured work</p>
     <h2>Projects I've built</h2>
-    <p>Enterprise platforms and consumer apps — what each one does and what I built.</p>
+    <p>Enterprise platforms and consumer apps — what each one does and the work I do on it.</p>
   </header>
 
   <!-- QAssure Hub -->
@@ -80,52 +80,84 @@
     <div class="case-media media-photo">
       <img src="images/qa-site.png" alt="A modern new-build house with a large lawn" width="1018" height="636" loading="lazy">
       <div class="float-card fc-top">
-        <img src="images/repaiir-icon.png" alt="" width="40" height="40">
-        <div><b>QAssure Hub</b><span>Inspection &amp; warranty platform</span></div>
+        <img src="images/qmobile-icon.png" alt="" width="40" height="40">
+        <div><b>QAssure Hub</b><span>New-home warranty platform</span></div>
       </div>
       <ul class="float-list" aria-hidden="true">
-        <li><i class="g"></i>Client portal</li>
-        <li><i class="a"></i>Quotes &amp; pricing</li>
-        <li><i class="v"></i>Approvals</li>
-        <li><i class="g"></i>Certificates</li>
+        <li><i class="g"></i>Inspections</li>
+        <li><i class="a"></i>Underwriting</li>
+        <li><i class="v"></i>Certificates</li>
+        <li><i class="g"></i>Invoicing &amp; Xero</li>
       </ul>
     </div>
     <div class="case-text">
-      <p class="eyebrow"><span class="chip chip-lime">Enterprise web platform</span> Alisco IT · 2026 – present</p>
+      <p class="eyebrow"><span class="chip chip-lime">Enterprise platform</span> Alisco IT · 2026 – present</p>
       <h3>QAssure Hub</h3>
-      <p class="sub">The platform behind a UK new-home warranty provider — from the first proposal to the final certificate.</p>
-      <p>Surveyors inspect plots on building sites and record defects. Staff price the work, approve it and issue certificates. Builders follow every site through their own client portal. I'm the main developer across the ASP.NET Core backend and the Angular web app.</p>
+      <p class="sub">The complete operating system of a UK new-home structural warranty business, shared by several companies.</p>
+      <p>It runs the whole journey: a builder applies, the builder is checked, the cover is priced and an insurer quote is obtained; the builder accepts and pays; the site is registered; surveyors inspect every plot as it is built; completion documents are collected; the insurer agrees and the certificate is issued; and every month the insurer receives a bordereau. I'm the main developer across the ASP.NET Core backend and the Angular web app.</p>
       <ul class="ticks">
-        <li><b>Client portal</b> — proposal wizard, quotes and acceptance, site registration, certificate requests, replies to inspection observations, invoices and help conversations.</li>
-        <li><b>Staff tools</b> — configurable pricing, approval workflows with second-person checks, and a spreadsheet-style plot grid.</li>
-        <li><b>Documents</b> — branded PDF reports and certificates, Excel exports and embedded Metabase dashboards.</li>
-        <li><b>Security</b> — company-scoped data access, OAuth 2.0 / OpenID Connect sign-in and virus-checked uploads, with unit tests in CI.</li>
+        <li><b>Inspections</b> — clients, developments and plots, inspection templates with stages and substages, defects and readings, and site visit, observation and completion reports built from mobile submissions.</li>
+        <li><b>Underwriting &amp; pricing</b> — company, credit and sanctions checks (Companies House, UK sanctions list, Charity Commission, social-landlord registers), versioned insurer rate sets, fees, discounts, insurer quotes and referrals.</li>
+        <li><b>Workflow</b> — task queues for eight staff teams, reminders, second-person approvals and secure share links for insurers.</li>
+        <li><b>Registration, completions &amp; certificates</b> — terms of business with client signature and countersign, certificates of registration, completion requirements, insurer evidence packs and certificate issue.</li>
+        <li><b>Finance</b> — pro forma and tax invoices, instalments and payments, automatic Xero sync and monthly insurer bordereaux.</li>
+        <li><b>Client portal</b> — builder sign-up with Companies House lookup, a 7-step proposal that saves as you type, online quote acceptance, invoices, observation replies with photos and certificate requests.</li>
+        <li><b>Documents &amp; reporting</b> — 25+ branded PDF documents (QuestPDF), Excel management reports (ClosedXML) and embedded Metabase dashboards.</li>
+        <li><b>Platform</b> — company-scoped data and branding, OAuth 2.0 / OpenID Connect, a queued email outbox, scheduled background workers, virus-checked uploads, GDPR tools and thousands of automated tests in CI.</li>
       </ul>
-      <ul class="tech"><li>ASP.NET Core 10</li><li>ABP Framework</li><li>EF Core</li><li>SQL Server</li><li>Angular 20</li><li>OpenIddict</li><li>QuestPDF</li><li>Azure</li></ul>
+      <ul class="tech"><li>ASP.NET Core 10</li><li>ABP Framework</li><li>EF Core</li><li>SQL Server</li><li>Angular 20</li><li>OpenIddict</li><li>QuestPDF</li><li>Xero</li><li>Metabase</li><li>Azure</li></ul>
     </div>
   </article>
 
-  <!-- Repaiir -->
+  <!-- Q Mobile -->
   <article class="case flip">
     <div class="case-media media-photo">
       <img src="images/qa-surveyor.png" alt="A site surveyor in a hard hat holding a tablet on a building site" width="834" height="788" loading="lazy">
       <div class="float-card fc-bottom">
-        <img src="images/repaiir-icon.png" alt="" width="40" height="40">
-        <div><b>Repaiir</b><span>Surveyor app · works offline</span></div>
-        <em class="sync">● 3 inspections to sync</em>
+        <img src="images/qmobile-icon.png" alt="" width="40" height="40">
+        <div><b>Q Mobile</b><span>Surveyor app · works offline</span></div>
+        <em class="sync">● 3 inspections waiting to sync</em>
       </div>
     </div>
     <div class="case-text">
       <p class="eyebrow"><span class="chip chip-violet">Mobile · offline-first</span> Alisco IT · 2026 – present</p>
-      <h3>Repaiir</h3>
-      <p class="sub">The surveyors' inspection app — built for building sites with no signal.</p>
-      <p>Surveyors record inspections, photos and defects on site. Everything is saved on the device first and synced with QAssure Hub when a connection comes back.</p>
+      <h3>Q Mobile – Surveyor App</h3>
+      <p class="sub">QAssure's inspection app: one Flutter codebase for Android, iOS, web and desktop, built for building sites with no signal.</p>
+      <p>Surveyors sync their assigned sites, walk each plot stage by stage, mark every item pass, fail or advisory with notes, photos and video, capture technical answers, and submit site visit, observation and completion inspections to QAssure Hub.</p>
       <ul class="ticks">
-        <li><b>Smart sync</b> — each surveyor's site brief downloads only for their own sites, and only when it has changed.</li>
-        <li><b>Secure uploads</b> — the app can write only its own inspection's files, and every file is virus-checked before the server reads it.</li>
-        <li><b>Reliable photos</b> — reports keep the order photos were picked in; fixed a freeze and crash when selecting many photos at once.</li>
+        <li><b>Offline first</b> — work is stored in a local Drift (SQLite) database; a sync engine queues uploads, watches the connection and never overwrites local work.</li>
+        <li><b>Dynamic forms</b> — a form engine with conditional fields, repeatable groups and photo/video fields, plus an in-app camera, image editor and compression.</li>
+        <li><b>Secure submission</b> — sign-in through the Hub's OAuth server with PIN or biometric unlock, short-lived single-file upload tokens and virus-checked files.</li>
+        <li><b>Release pipeline</b> — GitHub Actions for analysis, tests and signed Play Store and App Store builds, with separate dev, staging and production builds.</li>
       </ul>
-      <ul class="tech"><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Drift (SQLite)</li><li>go_router</li><li>OAuth 2.0</li></ul>
+      <ul class="tech"><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Drift (SQLite)</li><li>go_router</li><li>Dio</li><li>Firebase</li><li>Sentry</li></ul>
+    </div>
+  </article>
+
+  <!-- Repaiir -->
+  <article class="case">
+    <div class="case-media media-flow" aria-hidden="true">
+      <div class="flow-logo"><img src="images/repaiir-logo.png" alt="" width="121" height="56"></div>
+      <p class="flow-title">Every repair job, start to finish</p>
+      <ol class="lifecycle">
+        <li><i></i>Logged</li><li><i></i>Survey</li><li><i></i>Estimate</li><li><i></i>Authorised</li>
+        <li><i></i>Works</li><li><i></i>Audit</li><li><i></i>Invoiced</li><li class="done"><i></i>Paid</li>
+      </ol>
+      <div class="flow-tags"><span>Insurers</span><span>Clients</span><span>Homeowners</span><span>Brokers</span><span>Sub-contractors</span></div>
+    </div>
+    <div class="case-text">
+      <p class="eyebrow"><span class="chip chip-sky">Enterprise SaaS · claims &amp; repairs</span> Alisco IT · 2025 – present</p>
+      <h3>Repaiir</h3>
+      <p class="sub">A multi-client platform that runs property repair and insurance-claims work for building repair contractors.</p>
+      <p>Each job moves through a full lifecycle — logged, surveyed, estimated, authorised, scheduled, worked, audited, invoiced and paid — with SLA tracking, activity logs and a configurable workflow engine. Insurers, clients, homeowners, brokers and sub-contractors each get their own portal. I build features across finance, job costing, scheduling and the portals.</p>
+      <ul class="ticks">
+        <li><b>Finance</b> — invoices, credit notes (VAT and CIS), purchase orders and reconciliation, with Xero integration for invoices, credit notes and branch tracking.</li>
+        <li><b>Job costing &amp; P&amp;L</b> — schedule-of-rates estimates, variations, sub-contractor price revisions, approved works and profit-and-loss views.</li>
+        <li><b>Scheduling</b> — an allocation calendar for operatives and sub-contractors with colour coding, diary events, time slots and export.</li>
+        <li><b>Portals</b> — per-client branding, embedded Metabase analytics, document, photo and video sharing, and secure first-login set-up.</li>
+        <li><b>Platform</b> — 500+ pages, hundreds of SQL Server stored procedures, versioned Flyway migrations, Hangfire background jobs, a mobile API, SMS and email, and Azure DevOps CI, deployed per client with feature switches.</li>
+      </ul>
+      <ul class="tech"><li>VB.NET</li><li>C#</li><li>ASP.NET Web Forms</li><li>.NET Framework</li><li>SQL Server</li><li>Xero</li><li>Metabase</li><li>Hangfire</li><li>Syncfusion</li></ul>
     </div>
   </article>
 
@@ -310,7 +342,7 @@
   <ol class="journey">
     <li class="now">
       <span class="j-date">Sept 2025 — present</span>
-      <div><h3>Full-Stack Developer <em>Alisco IT</em></h3><p>Main developer on QAssure Hub (ASP.NET Core + Angular) and developer on Repaiir (Flutter). Maintain two legacy enterprise systems (Angular + Node.js + Flutter; VB.NET + C#) and the SQL stored procedures behind them. Create AI agents with Claude Code for code analysis.</p></div>
+      <div><h3>Full-Stack Developer <em>Alisco IT</em></h3><p>Main developer on QAssure Hub (ASP.NET Core + Angular), the platform that runs a UK new-home warranty business, and work on its Q Mobile surveyor app (Flutter). Build features on Repaiir, a multi-client property repair and insurance-claims platform (VB.NET, ASP.NET Web Forms, SQL Server): finance and Xero, job costing, scheduling and client portals. Also maintain an Angular + Node.js + Flutter system, write SQL Server stored procedures and create AI agents with Claude Code for code analysis.</p></div>
     </li>
     <li class="now">
       <span class="j-date">May 2026 — present</span>
