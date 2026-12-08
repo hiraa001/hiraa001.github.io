@@ -342,4 +342,7 @@ h1 {
 .auto-body > p:not(.eyebrow) { margin: 0; color: var(--muted); font-size: .96rem; }
 .auto-body .eyebrow { margin-bottom: 2px; }
 .auto-body .link { margin-top: auto; padding-top: 6px; }
+
+.auto-links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: auto; }
+.auto-links .link { margin-top: 0; padding-top: 6px; }
 @media (max-width: 760px) { .auto-grid { grid-template-columns: 1fr; } }

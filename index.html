@@ -32,6 +32,7 @@
       <li><a href="#work">Work</a></li>
       <li><a href="#apps">Apps</a></li>
       <li><a href="#automation">Automation</a></li>
+      <li><a href="#projects">Projects</a></li>
       <li><a href="#ai">AI</a></li>
       <li><a href="#experience">Experience</a></li>
     </ul>
@@ -302,10 +303,81 @@
   </div>
 </section>
 
+<!-- ================= WEB & MOBILE PROJECTS ================= -->
+<section class="section" id="projects">
+  <header class="sec-head">
+    <p class="sec-num">04 / Web &amp; mobile</p>
+    <h2>Web &amp; mobile projects</h2>
+    <p>Small open-source apps across the stack — Angular, ASP.NET Core, Node.js, Flutter and Kotlin. Each has tests and a README, and most run live in your browser.</p>
+  </header>
+  <div class="auto-grid">
+    <article class="auto-card">
+      <a class="auto-img" href="demos/job-tracker-angular/" target="_blank" rel="noopener"><img src="images/wm-job-tracker-angular.png" alt="Job application board with Wishlist, Applied, Interview and Offer columns" loading="lazy"></a>
+      <div class="auto-body">
+        <p class="eyebrow"><span class="chip chip-lime">Web · frontend</span> Angular 20</p>
+        <h3>Job Tracker</h3>
+        <p>A board for job applications: drag cards between stages, set follow-up reminders and see stats on response and interview rates. Built with signals and zoneless change detection; everything is saved in the browser.</p>
+        <ul class="tech"><li>Signals · standalone</li><li>CDK drag and drop</li><li>SVG charts</li><li>Karma · 51 tests</li></ul>
+        <div class="auto-links"><a class="link" href="demos/job-tracker-angular/" target="_blank" rel="noopener">Live demo ↗</a><a class="link" href="https://github.com/hiraa001/job-tracker-angular" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </div>
+    </article>
+    <article class="auto-card">
+      <a class="auto-img" href="demos/repair-booking/" target="_blank" rel="noopener"><img src="images/wm-repair-booking.png" alt="Repair booking: service, day and arrival window, and the staff week calendar" loading="lazy"></a>
+      <div class="auto-body">
+        <p class="eyebrow"><span class="chip chip-violet">Web · full stack</span> ASP.NET Core + Angular</p>
+        <h3>Repair Booking</h3>
+        <p>Customers book a home repair into a two-hour arrival window; staff see a week calendar, assign an engineer and move each job from Requested to Completed. The API stops double booking when two people take the last slot at once.</p>
+        <ul class="tech"><li>Minimal API</li><li>EF Core · SQLite</li><li>Angular 20</li><li>xUnit · Karma</li></ul>
+        <div class="auto-links"><a class="link" href="demos/repair-booking/" target="_blank" rel="noopener">Live demo ↗</a><a class="link" href="https://github.com/hiraa001/repair-booking" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </div>
+    </article>
+    <article class="auto-card">
+      <a class="auto-img" href="https://github.com/hiraa001/expense-splitter-api" target="_blank" rel="noopener"><img src="images/wm-expense-splitter-api.png" alt="Swagger UI showing the settle-up endpoint and its three transfers" loading="lazy"></a>
+      <div class="auto-body">
+        <p class="eyebrow"><span class="chip chip-sky">API · backend</span> Node.js + TypeScript</p>
+        <h3>Expense Splitter API</h3>
+        <p>A REST API for shared expenses: groups, equal or custom splits, balances and a settle-up that finds the fewest payments to clear every debt. Money is kept in whole pennies, so totals never drift.</p>
+        <ul class="tech"><li>Express · SQLite</li><li>JWT auth</li><li>OpenAPI · Swagger</li><li>Vitest · 51 tests</li></ul>
+        <div class="auto-links"><a class="link" href="https://github.com/hiraa001/expense-splitter-api" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </div>
+    </article>
+    <article class="auto-card">
+      <a class="auto-img" href="demos/inspection-app-flutter/" target="_blank" rel="noopener"><img src="images/wm-inspection-app-flutter.png" alt="Offline inspection app with a checklist and an outbox of submissions" loading="lazy"></a>
+      <div class="auto-body">
+        <p class="eyebrow"><span class="chip chip-amber">Mobile · offline-first</span> Flutter</p>
+        <h3>Offline Inspection App</h3>
+        <p>Inspect a site with no signal: pass, fail or advisory on each checklist item, with notes and photos. Submissions wait in an outbox and sync when the connection returns, retrying without ever sending a duplicate.</p>
+        <ul class="tech"><li>Riverpod · go_router</li><li>Hive CE</li><li>Sync with backoff</li><li>28 tests</li></ul>
+        <div class="auto-links"><a class="link" href="demos/inspection-app-flutter/" target="_blank" rel="noopener">Live demo ↗</a><a class="link" href="https://github.com/hiraa001/inspection-app-flutter" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </div>
+    </article>
+    <article class="auto-card">
+      <a class="auto-img" href="demos/expense-tracker-flutter/" target="_blank" rel="noopener"><img src="images/wm-expense-tracker-flutter.png" alt="Expense tracker with income and spending cards, a budget bar and a category chart" loading="lazy"></a>
+      <div class="auto-body">
+        <p class="eyebrow"><span class="chip chip-lime">Mobile · UI &amp; state</span> Flutter</p>
+        <h3>Expense Tracker</h3>
+        <p>Track income and spending by category, with a monthly budget that turns amber at 80% and red when over, a category donut and daily bars. Search, filters, swipe to delete with Undo, and dark mode.</p>
+        <ul class="tech"><li>Riverpod 3</li><li>fl_chart</li><li>Layered architecture</li><li>43 tests</li></ul>
+        <div class="auto-links"><a class="link" href="demos/expense-tracker-flutter/" target="_blank" rel="noopener">Live demo ↗</a><a class="link" href="https://github.com/hiraa001/expense-tracker-flutter" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </div>
+    </article>
+    <article class="auto-card">
+      <a class="auto-img" href="https://github.com/hiraa001/weather-compose" target="_blank" rel="noopener"><img src="images/wm-weather-compose.png" alt="Screen design of the weather app in light and dark themes" loading="lazy"></a>
+      <div class="auto-body">
+        <p class="eyebrow"><span class="chip chip-violet">Mobile · native Android</span> Kotlin</p>
+        <h3>Weather</h3>
+        <p>A native Android weather app: search any city, see the current weather, the next 24 hours and 7 days, and switch between °C and °F. Uses the free Open-Meteo API, so no key is needed. Pictured: the screen design.</p>
+        <ul class="tech"><li>Jetpack Compose</li><li>MVVM · StateFlow</li><li>Retrofit · DataStore</li><li>24 tests</li></ul>
+        <div class="auto-links"><a class="link" href="https://github.com/hiraa001/weather-compose" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
 <!-- ================= AI ================= -->
 <section class="section" id="ai">
   <header class="sec-head">
-    <p class="sec-num">04 / AI</p>
+    <p class="sec-num">05 / AI</p>
     <h2>AI agents &amp; automation</h2>
     <p>I design and build AI agents with Claude Code, and deep-learning tools as APIs.</p>
   </header>
@@ -366,7 +438,7 @@
 <!-- ================= STACK ================= -->
 <section class="section" id="stack">
   <header class="sec-head">
-    <p class="sec-num">05 / Skills</p>
+    <p class="sec-num">06 / Skills</p>
     <h2>Tools I use every day</h2>
   </header>
   <div class="marquee" aria-hidden="true">
@@ -388,7 +460,7 @@
 <!-- ================= EXPERIENCE ================= -->
 <section class="section" id="experience">
   <header class="sec-head">
-    <p class="sec-num">06 / Experience</p>
+    <p class="sec-num">07 / Experience</p>
     <h2>Where I've worked</h2>
   </header>
   <ol class="journey">
@@ -417,7 +489,7 @@
 
 <!-- ================= CONTACT ================= -->
 <section class="contact" id="contact">
-  <p class="sec-num">07 / Contact</p>
+  <p class="sec-num">08 / Contact</p>
   <h2>Let's build<br><span>something great.</span></h2>
   <p class="contact-sub">Hiring for a full-stack, mobile or AI role? I usually reply within a day.</p>
   <div class="mail">
