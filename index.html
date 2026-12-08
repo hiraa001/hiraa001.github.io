@@ -31,6 +31,7 @@
     <ul id="menu">
       <li><a href="#work">Work</a></li>
       <li><a href="#apps">Apps</a></li>
+      <li><a href="#automation">Automation</a></li>
       <li><a href="#ai">AI</a></li>
       <li><a href="#experience">Experience</a></li>
     </ul>
@@ -250,10 +251,61 @@
   </div>
 </section>
 
+<!-- ================= AI AUTOMATION ================= -->
+<section class="section" id="automation">
+  <header class="sec-head">
+    <p class="sec-num">03 / AI automation</p>
+    <h2>AI automation projects</h2>
+    <p>Open-source tools that put LLMs to work on real business tasks — each with tests, CI and a demo mode you can run without an API key.</p>
+  </header>
+  <div class="auto-grid">
+    <article class="auto-card">
+      <a class="auto-img" href="https://github.com/hiraa001/ad-insights-agent" target="_blank" rel="noopener"><img src="images/ai-ad-insights.png" alt="Daily ad performance report with anomalies, causes and recommended actions" loading="lazy"></a>
+      <div class="auto-body">
+        <p class="eyebrow"><span class="chip chip-lime">Agent · tool use</span> Python</p>
+        <h3>Ad Insights Agent</h3>
+        <p>A Claude agent that reads AdMob and Google Ads exports, finds spend spikes and revenue drops, and writes a daily report with causes and next actions. Every number it states is checked against its tool results.</p>
+        <ul class="tech"><li>Claude tool use</li><li>Anomaly detection</li><li>SQLite · Metabase</li><li>pytest · CI</li></ul>
+        <a class="link" href="https://github.com/hiraa001/ad-insights-agent" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+    </article>
+    <article class="auto-card">
+      <a class="auto-img" href="https://github.com/hiraa001/sql-guard-mcp" target="_blank" rel="noopener"><img src="images/ai-sql-guard.png" alt="Claude querying a SQL Server database through the MCP server, with a blocked delete" loading="lazy"></a>
+      <div class="auto-body">
+        <p class="eyebrow"><span class="chip chip-violet">MCP server</span> TypeScript</p>
+        <h3>SQL Guard MCP</h3>
+        <p>A Model Context Protocol server that lets Claude explore and query SQL Server safely: every query is parsed and checked, only reads are allowed, and rows and time are limited.</p>
+        <ul class="tech"><li>Model Context Protocol</li><li>SQL Server</li><li>SQL parsing</li><li>Vitest · CI</li></ul>
+        <a class="link" href="https://github.com/hiraa001/sql-guard-mcp" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+    </article>
+    <article class="auto-card">
+      <a class="auto-img" href="https://github.com/hiraa001/invoice-extractor-ai" target="_blank" rel="noopener"><img src="images/ai-invoice.png" alt="Invoice extraction results with validation warnings" loading="lazy"></a>
+      <div class="auto-body">
+        <p class="eyebrow"><span class="chip chip-sky">Vision · structured output</span> Python</p>
+        <h3>Invoice Extractor</h3>
+        <p>Reads invoices and receipts (PDF or photo) with Claude's vision into validated data. It checks VAT and totals, flags anything that needs review, and exports to Excel and a Xero-ready file.</p>
+        <ul class="tech"><li>Structured outputs</li><li>Pydantic</li><li>FastAPI</li><li>XLSX · Xero CSV</li></ul>
+        <a class="link" href="https://github.com/hiraa001/invoice-extractor-ai" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+    </article>
+    <article class="auto-card">
+      <a class="auto-img" href="https://github.com/hiraa001/email-triage-ai" target="_blank" rel="noopener"><img src="images/ai-email-triage.png" alt="Inbox triage dashboard with priority, extracted details and a draft reply" loading="lazy"></a>
+      <div class="auto-body">
+        <p class="eyebrow"><span class="chip chip-amber">Workflow · human in the loop</span> TypeScript</p>
+        <h3>Email Triage AI</h3>
+        <p>Sorts a shared inbox: classifies each email, pulls out the details, sets an explainable priority and drafts a reply that a person approves. Instructions hidden inside emails are ignored.</p>
+        <ul class="tech"><li>Structured outputs</li><li>Prompt-injection defence</li><li>Express · SQLite</li><li>Vitest · CI</li></ul>
+        <a class="link" href="https://github.com/hiraa001/email-triage-ai" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+    </article>
+  </div>
+</section>
+
 <!-- ================= AI ================= -->
 <section class="section" id="ai">
   <header class="sec-head">
-    <p class="sec-num">03 / AI</p>
+    <p class="sec-num">04 / AI</p>
     <h2>AI agents &amp; automation</h2>
     <p>I design and build AI agents with Claude Code, and deep-learning tools as APIs.</p>
   </header>
@@ -314,7 +366,7 @@
 <!-- ================= STACK ================= -->
 <section class="section" id="stack">
   <header class="sec-head">
-    <p class="sec-num">04 / Skills</p>
+    <p class="sec-num">05 / Skills</p>
     <h2>Tools I use every day</h2>
   </header>
   <div class="marquee" aria-hidden="true">
@@ -336,7 +388,7 @@
 <!-- ================= EXPERIENCE ================= -->
 <section class="section" id="experience">
   <header class="sec-head">
-    <p class="sec-num">05 / Experience</p>
+    <p class="sec-num">06 / Experience</p>
     <h2>Where I've worked</h2>
   </header>
   <ol class="journey">
@@ -365,7 +417,7 @@
 
 <!-- ================= CONTACT ================= -->
 <section class="contact" id="contact">
-  <p class="sec-num">06 / Contact</p>
+  <p class="sec-num">07 / Contact</p>
   <h2>Let's build<br><span>something great.</span></h2>
   <p class="contact-sub">Hiring for a full-stack, mobile or AI role? I usually reply within a day.</p>
   <div class="mail">

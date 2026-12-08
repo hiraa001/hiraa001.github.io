@@ -328,3 +328,18 @@ h1 {
 .flow-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .flow-tags span { font-family: var(--mono); font-size: .72rem; color: var(--muted); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); }
 @media (max-width: 520px) { .media-flow { aspect-ratio: auto; padding: 24px 18px; } .lifecycle { grid-template-columns: repeat(2, 1fr); } }
+
+/* AI automation project cards */
+.chip-amber { color: var(--amber); border-color: rgba(251, 191, 36, .3); background: rgba(251, 191, 36, .07); }
+.auto-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.auto-card { display: flex; flex-direction: column; border-radius: var(--radius); border: 1px solid var(--line); background: var(--card); overflow: hidden; transition: border-color .3s, transform .3s; }
+.auto-card:hover { border-color: var(--line-2); transform: translateY(-4px); }
+.auto-img { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #0d0d10; border-bottom: 1px solid var(--line); }
+.auto-img img { width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform .8s cubic-bezier(.2, .8, .2, 1); }
+.auto-card:hover .auto-img img { transform: scale(1.03); }
+.auto-body { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.auto-body h3 { font-size: 1.35rem; font-weight: 700; letter-spacing: -.02em; }
+.auto-body > p:not(.eyebrow) { margin: 0; color: var(--muted); font-size: .96rem; }
+.auto-body .eyebrow { margin-bottom: 2px; }
+.auto-body .link { margin-top: auto; padding-top: 6px; }
+@media (max-width: 760px) { .auto-grid { grid-template-columns: 1fr; } }
